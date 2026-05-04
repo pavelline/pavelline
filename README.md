@@ -1,16 +1,13 @@
-## Hi there 👋
+# 👋 Hi, I'm Pavel Line
 
-<!--
-**pavelline/pavelline** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💼 About Me
+I'm a software developer focused on **creating cutting-edge applications** that track the **latest news before it's even released**. I love exploring emerging trends and turning them into actionable insights.
 
-Here are some ideas to get you started:
+## 🛠️ Skills & Expertise
+- **Programming:** Python, JavaScript, C++
+- **Technologies:** Web scraping, APIs, Data Analysis, Automation
+- **Interests:** Real-time data processing, predictive analytics, AI-driven news aggregation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌐 Current Project
+Developing software that **monitors and detects news before it officially hits the media**, helping users stay ahead of the curve.
+
